@@ -1,248 +1,246 @@
 <!-- Generado desde index.html con build-md.py. No editar a mano. -->
 
-Versión 1.0 · 17 dic 2026
+# Manual de marca
 
-# Manual de identidad
+Versión 2.0 · 17 de diciembre de 2026
 
-Cenital se sostiene con el aporte voluntario de quienes lo leen. Esa relación se tiene que reconocer en una nota, en el menú y hasta en un aviso de pago.
+## Introducción
 
-## 01 Principios
+Cenital es un medio argentino que ofrece contexto y análisis para entender las noticias. Se sostiene con el aporte voluntario de quienes lo leen.
 
-**Primero, la lectura.** Dale aire a la nota y dejá claro quién la firma. Cuando pidas apoyo, contá qué hace posible el aporte. Cuando alguien ya nos sostiene, agradecele y ayudalo a resolver lo que vino a hacer.
+Esta guía reúne pautas y archivos de marca para imprentas, otros medios, organizaciones aliadas y los equipos de edición, redes y video de Cenital.
 
-En esta guía, **propuesta** indica una decisión pendiente. Las muestras del menú de diciembre son un prototipo.
+## Logo
 
-## 02 Marca
+### Logo completo
 
-Usá la C roja solo sobre blanco, azul marino de Cenital (#061936) o los fondos oscuros #0E1B30 y #020913. La C supera el contraste de 3 a 1 en los cuatro casos. Sobre el gris del pie apenas llega a 1,91 a 1.
+Siempre que puedas, usalo sobre blanco. Conservá el dibujo y la distancia entre las letras.
 
-En otros colores, grises, fotos y videos usá la firma blanca. Si el fondo es tan claro que el blanco pierde contraste, elegí la firma azul marino. En video, verificá el contraste durante toda la toma. Si varía demasiado, apoyá la marca sobre una placa lisa.
+### Isotipo
 
-Claro
+Usá la C con su acento en avatares, favicons o en una esquina del video.
 
-Original · #FF312E y #011936
+## Versiones de color
 
-Oscuro
+Elegí la versión según el fondo y la cantidad de tintas. En el isotipo, la versión original y la roja son idénticas.
 
-Superficie oscura · #FF312E y #F7F9FC
+### Original
 
-Blanco sobre gris
+C roja y letras azules sobre blanco.
 
-Pie gris · #58595E
+### Azul marino
 
-Azul sobre fondo claro
+Para fondos muy claros.
 
-Gris claro · #C6C6C6
+### Negro
 
-Isologo original · Marca de agua · blanco al 10 %
+Para imprimir a una tinta sobre blanco.
 
-**Tamaño y aire.** Respetá una altura mínima de 30 px en pantalla y 10 mm en papel. Medí la altura visible de la C y dejá el doble de esa medida libre en cada lado.
+### Blanco
 
-**Única excepción al margen.** En la cabecera del sitio, centrá la firma en vertical y separala de los controles vecinos por una distancia fija. En celular dejá 6 px para la firma de 108 × 33 px, en tablet 10 px para la de 132 × 41 px y en escritorio 14 px para la de 160 × 49 px. Medí desde la caja del SVG hasta la del control.
+En negativo sobre negro o gris oscuro.
 
-Para imprimir a una tinta, usá el original monocromo. No improvises combinaciones de colores.
+### Hueso
 
-La C translúcida de arriba es una marca de agua. Para identificar a Cenital, usá el original sólido. No estires ni recortes la marca. Al lado de otras marcas, respetá el área libre, igualá las alturas cuando puedas y ajustá las proporciones visuales si el otro logo es vertical.
+Alternativa al blanco en fondos oscuros.
 
-## 03 Color
+### Rojo
 
-- Rojo #EA473B
+A una tinta sobre blanco.
 
-- Azul marino #061936
+### Rojo negativo
 
-- Amarillo #F9C22E
+En blanco sobre una placa roja.
 
-El rojo identifica a Cenital. Esta paleta es para la interfaz. Para enlaces en claro usá el rojo más oscuro de la tabla. El azul sostiene la lectura y el amarillo señala la invitación a sumarse.
+### C roja sobre azul
 
-Valores de referencia · prefijo --cenital-
+Con letras blancas sobre azul marino.
 
-| Uso | Claro | Oscuro |
+Buscá un contraste de al menos 3 a 1 en cada parte de la marca. Usá la C roja solo sobre blanco (3,69 a 1) o azul marino de Cenital (4,77 a 1). También funciona en los fondos de pantalla #061936, #0E1B30 y #020913.
+
+**Sobre negro, solo el isotipo puede ir en rojo.** Para el logo completo elegí blanco o hueso. Nunca uses la versión de dos colores sobre negro o rojo.
+
+## Área de resguardo
+
+Medí la altura de la C desde la punta del acento hasta la base. Esa medida es x. Dejá 2x libres arriba, abajo y a cada lado del logo o del isotipo. Mantené textos, bordes y otras marcas fuera de ese espacio.
+
+Si la C mide 10 mm de alto, dejá 20 mm libres por lado.
+
+## Tamaño mínimo
+
+Medí la altura del dibujo visible, sin contar el margen ni el fondo de la placa.
+
+| Versión | Pantalla | Impresión |
 | --- | --- | --- |
-| page | #FBFBFB | #020913 |
-| surface | #FFFFFF | #0E1B30 |
-| surface-raised | #F7F7F7 | #14243B |
-| text | #061936 | #F7F9FC |
-| text-muted | #58595E | #C7D0DC |
-| link | #D03F35 | #FD7267 |
-| link-hover | #A01309 | #FFACA2 |
-| action-red | #D03F35 | #A01309 |
-| border | #E1E1E7 | #32445D |
-| focus | #061936 | #F9C22E |
-| success | #176B3A | #8BE0AA |
-| warning | #856404 | #F8D06C |
-| error | #721C24 | #FFACA2 |
+| Logo completo | 30 px | 10 mm |
+| Isotipo | 16 px | 5 mm |
 
-Contraste medido · WCAG 2.x
+Comprobá a tamaño real que el acento se distinga de la C.
 
-Cada valor se lee contra 1. La última columna indica si alcanza el mínimo para ese uso.
+## Usos sobre fondos e imágenes
 
-| Uso | Tinta / fondo | Razón | ¿Pasa? |
-| --- | --- | --- | --- |
-| Invitación | #061936 / #F9C22E | 10,65 | Sí · 4,5 |
-| Gestión | #FFFFFF / #061936 | 17,50 | Sí · 4,5 |
-| Gestión oscura | #061936 / #F7F9FC | 16,59 | Sí · 4,5 |
-| Enlace | #D03F35 / #FFFFFF | 4,73 | Sí · 4,5 |
-| Enlace en página | #D03F35 / #FBFBFB | 4,57 | Sí · 4,5 |
-| Rojo de interfaz | #EA473B / #FFFFFF | 3,84 | No · 4,5 |
-| Enlace oscuro | #FD7267 / #0E1B30 | 6,39 | Sí · 4,5 |
-| Lectura oscura | #F7F9FC / #020913 | 18,94 | Sí · 4,5 |
-| Baja | #FFFFFF / #A01309 | 8,10 | Sí · 4,5 |
-| Baja sin borde claro | #A01309 / #0E1B30 | 2,13 | No · 3 |
-| Foco amarillo | #F9C22E / #FFFFFF | 1,64 | No · 3 |
-| Foco oscuro | #F9C22E / #0E1B30 | 10,49 | Sí · 3 |
-| Buscador exterior | #8A8B92 / #FFFFFF | 3,39 | Sí · 3 |
-| Buscador interior | #8A8B92 / #F4F4F6 | 3,09 | Sí · 3 |
-| Buscador oscuro | #6B7C96 / #0E1B30 | 4,06 | Sí · 3 |
-| Interior oscuro | #6B7C96 / #14243B | 3,68 | Sí · 3 |
-| Pista anterior | #959599 / #FFFFFF | 2,98 | No · 4,5 |
-| Pista y texto auxiliar | #58595E / #FFFFFF | 6,99 | Sí · 4,5 |
+Sobre grises y otros colores, usá blanco. Si el fondo es muy claro, elegí azul marino. Reservá el hueso para fondos oscuros. Nunca lo uses sobre fondos claros.
 
-## 04 Tipografía
+En una foto, ubicá el logo blanco en una zona oscura y pareja.
 
-Claro
+En video, probá el hueso sobre una placa azul si cambia la luz.
+
+Revisá toda la toma. Si la marca pierde contraste en algún momento, usá una placa lisa que cubra el área de resguardo.
+
+## Usos no permitidos
+
+No estires el logo.
+
+No lo gires.
+
+No cambies los colores.
+
+No agregues sombras.
+
+Evitá el bajo contraste.
+
+No muevas el acento.
+
+Usá los archivos originales. Evitá recortes, contornos y combinaciones de color que no figuren en este manual.
+
+## Convivencia con otras marcas
+
+Igualá las alturas siempre que puedas y respetá el área de resguardo de cada marca. Si la otra es vertical, ajustá su tamaño hasta que ambas tengan un peso visual parecido.
+
+En este ejemplo, Cenital y la marca ficticia Aliada comparten altura y fondo blanco. Pedí a la otra organización la versión oficial para el fondo elegido y usala sin cambios.
+
+## Color
+
+### Colores principales
+
+Usá estos valores para el logo y el isotipo.
+
+**Rojo** #FE312E
+
+RGB 254 49 46
+
+CMYK 0 92 87 0
+
+**Azul marino** #001936
+
+RGB 0 25 54
+
+CMYK 97 84 47 61
+
+### Color para el logo sobre fondos oscuros
+
+**Hueso** #E3DAC9
+
+RGB 227 218 201
+
+CMYK a definir con imprenta
+
+### Colores complementarios
+
+Combiná estos tonos con los principales en fondos, gráficos y textos. Nunca los uses para reemplazar los colores del logo.
+
+**Rojo claro** #F95755
+
+RGB 249 87 85
+
+CMYK 0 81 63 0
+
+**Gris claro** #C6C6C6
+
+RGB 198 198 198
+
+CMYK 22 17 18 0
+
+**Gris medio** #7E7E7E
+
+RGB 126 126 126
+
+CMYK 52 44 44 8
+
+**Gris oscuro** #58595E
+
+RGB 88 89 94
+
+CMYK 65 57 50 26
+
+Los valores CMYK vienen del manual de 2022. Confirmalos con la imprenta antes de imprimir la tirada.
+
+### Colores de pantalla para productos digitales
+
+Rojo #EA473B
+
+Azul marino #061936
+
+Invitación #F9C22E
+
+El rojo de pantalla mejora el contraste sobre blanco. Para texto común sobre blanco, usá un tono más oscuro que alcance 4,5 a 1.
+
+## Tipografía
+
+### Lora
+
+Para textos largos en notas y newsletters. Usá los pesos 400 y 600, con sus cursivas.
+
+[Descargá Lora en Google Fonts](https://fonts.google.com/specimen/Lora)
+
+A las nueve, en los pasillos ya se hablaba de los votos que faltaban.
+
+### Noto Sans
+
+Reservá el peso 600 para titulares editoriales. Escribí con mayúscula inicial y minúsculas.
+
+[Descargá Noto Sans en Google Fonts](https://fonts.google.com/specimen/Noto+Sans)
 
 ¿Qué cambia en el Congreso?
 
-Las claves de la sesión del jueves.
+### Source Sans 3
 
-La discusión empezó temprano. A las nueve, en los pasillos ya se hablaba de los votos que faltaban.
+Es el nombre actual de Source Sans Pro. Usala en menús, secciones, fechas, volantas y textos en mayúsculas. Pesos 400, 600, 700 y 900.
 
-**Política · 4 min de lectura**
+[Descargá Source Sans 3 en Google Fonts](https://fonts.google.com/specimen/Source+Sans+3)
 
-Oscuro
+Política · Jueves 17 de diciembre
 
-¿Qué cambia en el Congreso?
-
-Las claves de la sesión del jueves.
-
-La discusión empezó temprano. A las nueve, en los pasillos ya se hablaba de los votos que faltaban.
-
-**Política · 4 min de lectura**
-
-**Noto Sans 600.** Reservala para titulares editoriales, con mayúscula inicial y minúsculas. En la página de una nota, el título pasa de 24 a 28 px desde 992 px. Corregí a 600 las reglas del tema que todavía piden 700.
-
-**Source Sans 3.** Usala en toda la interfaz, incluidos menús, botones, nombres de sección, fechas, horas, etiquetas breves, textos en mayúsculas y volantas. Está diseñada para interfaces, es angosta y permite acomodar etiquetas largas, ofrece pesos del 400 al 900 y ya se usa así en casi todo el sitio.
-
-En el menú nuevo, los enlaces crecieron 1 px para compensar el menor tamaño aparente de las letras. Usá 18 px en escritorio y 19 px en el menú principal del celular. Las bajadas de las notas pasan de 18 a 20 px desde 768 px.
-
-**Lora.** Reservala para textos largos de notas, newsletters y descripciones. Base de 16 px con interlínea de 24 px. Lora y Noto Sans tienen 400 y 600, con sus cursivas. Si cambia un archivo de fuente, publicalo con otro nombre.
-
-## 05 Botones
-
-**En /sumate**, usá amarillo con texto azul para invitar a la gente a sostener nuestro periodismo. Dentro del formulario, los pasos como “Continuar al pago” van en azul marino con texto blanco.
-
-En oscuro, la invitación conserva sus colores. Para las gestiones usá #F7F9FC con texto azul marino. En las acciones destructivas mantené #A01309 con texto blanco y agregá un borde claro sobre paneles oscuros.
-
-Claro
-
-- Seamos Mejores amigos
-
-- Continuar al pago
-
-- Cambiar medio de pago
-
-- Volver
-
-- Dar de baja mi aporte
-
-- Guardar cambios
-
-- Guardando…
-
-Oscuro
-
-- Seamos Mejores amigos
-
-- Continuar al pago
-
-- Cambiar medio de pago
-
-- Volver
-
-- Dar de baja mi aporte
-
-- Guardar cambios
-
-- Guardando…
-
-En Mi Cenital, diálogos, alta, tarjetas y cambio de medio de pago, usá relleno para la acción principal, contorno para la secundaria y enlace subrayado para la terciaria. Entre estos botones, reservá el rojo para acciones destructivas. En el resto del sitio el rojo tiene otros usos.
-
-En la cabecera, los botones miden 40 px en celular, 46 px en tablet y 52 px en escritorio. En las pantallas de membresía usá 48 px de alto, radio de 24 px y texto de 16 px en 600. En tarjetas, 40 px y 14 px. El tema baja el brillo al 95 % al pasar el puntero. En gestión, el control inactivo queda al 60 % de opacidad.
-
-**Propuesta.** Al presionar, subrayá la etiqueta. Mientras se guarda, bloqueá el segundo envío y anunciá el estado.
-
-## 06 Íconos
-
-El tema usa Font Awesome para búsqueda, enlaces, RSS, cierre, flechas y redes. Los íconos de interfaz heredan el color del texto y miden 1 em. En el menú nuevo conviven con dibujos de línea.
-
-Navegación · Membresías Estado · Mejores amigos
-
-**Un sello, dos usos.** Para navegar usá el contorno oficial de seis lóbulos. Para identificar a quien sostiene a Cenital, rellená el contorno exterior con amarillo #F9C22E y conservá la tilde original en azul #061936. Una línea amarilla fina se pierde sobre blanco.
-
-### Cuenta en la cabecera
-
-Claro · Escritorio y celular
-
-- Ingresar
-
-- Mi Cenital
-
-- Seamos Mejores amigos
-
-- Mi Cenital
-
-- Gracias por ser parte de Mejores amigos
-
-Oscuro · Escritorio y celular
-
-- Ingresar
-
-- Mi Cenital
-
-- Seamos Mejores amigos
-
-- Mi Cenital
-
-- Gracias por ser parte de Mejores amigos
-
-**Sin sesión**, mostrá el ícono de persona y “Ingresar” en un botón de contorno. **Con sesión**, usá un botón relleno con “Mi Cenital”. En ambos casos mantené la invitación amarilla mientras la persona no tenga una membresía activa.
-
-**Con membresía activa**, reemplazá la persona por el sello dentro del botón. En el lugar de la invitación amarilla, escribí en tono secundario “Gracias por ser parte de Mejores amigos”.
-
-**En celular**, usá un círculo de 40 px con la persona. Si la membresía está activa, sumá el sello de 20 px en la esquina inferior derecha y mostrá el agradecimiento en el menú. Conservá el nombre accesible del control.
-
-Verificá la membresía activa por separado: tener una cuenta no implica tener una membresía. La cabecera tiene que funcionar sin nombre ni iniciales.
-
-## 07 Voz
+## Voz
 
 Hablá de vos. Usá verbos concretos y explicá el próximo paso. Escribí “Mejores amigos” y “Mi Cenital”. En espacios chicos, “Sumate”. Si entra, “Seamos Mejores amigos”. En el alta evitá cualquier otra invitación.
 
-Al recibir un aporte
+Cuando pidas apoyo, contá qué hace posible el aporte. Presentá los beneficios, como los descuentos con organizaciones amigas, después de que la persona se sume y como una forma de agradecimiento. Evitá hablar de derechos adquiridos.
+
+### Al recibir un aporte
 
 Gracias por sostener el periodismo de Cenital.
 
-Si falla el cobro
+### Si falla el cobro
 
 No pudimos procesar tu aporte. Podés revisar el medio de pago en Mi Cenital.
 
-La invitación habla de sostener el periodismo de Cenital. Contá qué beneficios hay recién después de que alguien se suma. Por ejemplo, presentá los descuentos con organizaciones amigas como una forma de agradecer su aporte. Evitá hablar de derechos adquiridos. Si un pago falla, evitá “deuda”, “mora” y “regularizá”.
-
-## 08 Modo oscuro
-
-El sitio arranca en Claro. Respetá la preferencia guardada. Si la persona eligió Sistema, seguí al dispositivo. Gane Quien Gane siempre va en oscuro.
-
-Aplicá la columna oscura de la tabla antes de mostrar la página. Conservá el amarillo con texto azul. Cargá los estilos desde el primer cuadro y reservá el espacio del logo para evitar destellos y saltos.
-
-**Propuesta para el menú.** Usá la superficie oscura #0E1B30. En el buscador combiná #8A8B92 con fondo #F4F4F6 en claro y #6B7C96 con #14243B en oscuro.
-
-## 09 Otras marcas
+Si un pago falla, evitá “deuda”, “mora” y “regularizá”.
 
 Preguntá “¿Cómo querés pagar?” y ofrecé “Tarjeta” o “Cuenta bancaria”. Si hace falta anticipar una redirección, nombrá al procesador en la explicación.
 
-Para Mercado Pago y las redes, pedí el original al titular de la marca. Usá la versión oficial para cada fondo, sin recolorear, calcar ni modificar. Etiquetá el ícono de X como “X”. Cuando abras una cuenta en otra red, priorizá el usuario “cenitalcom”.
+## Producto digital
 
-## 10 Accesibilidad
+Usá el azul marino para la lectura, el rojo para destacar información y el amarillo con texto azul para invitar a sumarse. Combiná Lora en las notas, Noto Sans en los titulares y Source Sans 3 en la interfaz.
 
-**Mínimos propuestos · WCAG AA.** Verificá 4,5 a 1 en texto común y 3 a 1 en texto grande (24 px o 18,67 px en negrita), contornos necesarios y foco.
+Verificá un contraste mínimo de 4,5 a 1 en texto común y de 3 a 1 en texto grande, contornos necesarios y foco. Probá la navegación con teclado y el zoom al 200 %. Dejá el foco visible y dales un nombre accesible a los controles.
 
-En claro usá #58595E para las pistas de los campos. Probá el recorrido con Tab. Usá un anillo sólido de 2 px separado 3 px, azul marino sobre claro y amarillo sobre oscuro. Dejá visible el foco, nombrá los controles sin texto y acompañá cada error con una explicación. Probá también con zoom al 200 %.
+Hablá de vos y explicá cómo resolver cada error. Al abrir una cuenta en otra red, priorizá el usuario “cenitalcom”.
+
+## Descargas
+
+Elegí SVG para imprenta y diseños que necesites ampliar. Los archivos están en RGB. Acordá con la imprenta la conversión a CMYK. Usá PNG para redes y video. El logo mide 2000 px de ancho. El isotipo en PNG está listo para usar como avatar. Mide 640 px de alto y viene centrado en un cuadrado de 1000 × 1000 px.
+
+Los archivos de marca tienen fondo transparente, salvo la versión rojo negativo, que incluye la placa roja y el área de resguardo.
+
+[Descargá las 28 piezas en ZIP](descargas/cenital-marca.zip)
+
+| Versión | Logo completo | Isotipo |
+| --- | --- | --- |
+| Original | [SVG](descargas/cenital-logo-original.svg) [PNG](descargas/cenital-logo-original.png) | [SVG](descargas/cenital-isotipo-original.svg) [PNG](descargas/cenital-isotipo-original.png) |
+| Azul marino | [SVG](descargas/cenital-logo-azul.svg) [PNG](descargas/cenital-logo-azul.png) | [SVG](descargas/cenital-isotipo-azul.svg) [PNG](descargas/cenital-isotipo-azul.png) |
+| Negro | [SVG](descargas/cenital-logo-negro.svg) [PNG](descargas/cenital-logo-negro.png) | [SVG](descargas/cenital-isotipo-negro.svg) [PNG](descargas/cenital-isotipo-negro.png) |
+| Blanco | [SVG](descargas/cenital-logo-blanco.svg) [PNG](descargas/cenital-logo-blanco.png) | [SVG](descargas/cenital-isotipo-blanco.svg) [PNG](descargas/cenital-isotipo-blanco.png) |
+| Hueso | [SVG](descargas/cenital-logo-hueso.svg) [PNG](descargas/cenital-logo-hueso.png) | [SVG](descargas/cenital-isotipo-hueso.svg) [PNG](descargas/cenital-isotipo-hueso.png) |
+| Rojo | [SVG](descargas/cenital-logo-rojo.svg) [PNG](descargas/cenital-logo-rojo.png) | [SVG](descargas/cenital-isotipo-rojo.svg) [PNG](descargas/cenital-isotipo-rojo.png) |
+| Rojo negativo | [SVG](descargas/cenital-logo-rojo-negativo.svg) [PNG](descargas/cenital-logo-rojo-negativo.png) | [SVG](descargas/cenital-isotipo-rojo-negativo.svg) [PNG](descargas/cenital-isotipo-rojo-negativo.png) |

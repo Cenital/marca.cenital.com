@@ -53,6 +53,9 @@ class Converter(HTMLParser):
         elif tag in ("strong", "b"):
             self.line += " **"
             end = "** "
+        elif tag == "a" and not (dict(attrs).get("href") or "#").startswith("#"):
+            self.line += " ["
+            end = "](" + dict(attrs)["href"] + ") "
         elif tag == "br":
             self.line += " · "
             return
@@ -105,6 +108,7 @@ def build():
     head = "<!-- Generado desde index.html con build-md.py. No editar a mano. -->"
     body = "\n\n".join([head] + conv.out)
     body = re.sub(r"\*\*(\S[^*]*?)\s+\*\*", r"**\1**", body)
+    body = re.sub(r"\[\s+", "[", body)
     return re.sub(r"\*\* ([,.;:])", r"**\1", body) + "\n"
 
 

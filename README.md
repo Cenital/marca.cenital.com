@@ -1,12 +1,13 @@
 # Manual de identidad de marca de Cenital
 
-Guía de uso de la marca de Cenital: logo, color, tipografía, botones, íconos, voz, modo oscuro, otras marcas y accesibilidad.
+Guía de uso de la marca de Cenital para imprentas, otros medios, organizaciones aliadas y equipos propios: logo e isotipo, versiones de color, resguardo, tamaño mínimo, usos no permitidos, color, tipografía, voz y descargas.
 
-Versión 1.0 · 17 de diciembre de 2026.
+Versión 2.0 · 17 de diciembre de 2026.
 
 Se publica en https://marca.cenital.com.
 
 - `index.html` es la fuente: el manual para personas, en un único archivo sin dependencias externas.
+- `descargas/` tiene el logo y el isotipo en SVG y PNG, y un ZIP con todo.
 - `manual.md` es la misma información en texto, para agentes y otras herramientas. Se genera desde el HTML; no se edita a mano.
 
 Cada cambio en `index.html` va en el mismo PR que su `manual.md` regenerado:
