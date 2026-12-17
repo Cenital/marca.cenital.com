@@ -54,7 +54,7 @@ En blanco sobre una placa roja.
 
 ### C roja sobre azul
 
-Con letras blancas sobre azul marino.
+Con letras blancas sobre azul marino. Descargá esta versión.
 
 Buscá un contraste de al menos 3 a 1 en cada parte de la marca. Usá la C roja solo sobre blanco (3,69 a 1) o azul marino de Cenital (4,77 a 1). También funciona en los fondos de pantalla #061936, #0E1B30 y #020913.
 
@@ -231,9 +231,11 @@ Hablá de vos y explicá cómo resolver cada error. Al abrir una cuenta en otra 
 
 Elegí SVG para imprenta y diseños que necesites ampliar. Los archivos están en RGB. Acordá con la imprenta la conversión a CMYK. Usá PNG para redes y video. El logo mide 2000 px de ancho. El isotipo en PNG está listo para usar como avatar. Mide 640 px de alto y viene centrado en un cuadrado de 1000 × 1000 px.
 
-Los archivos de marca tienen fondo transparente, salvo la versión rojo negativo, que incluye la placa roja y el área de resguardo.
+Las versiones “Rojo negativo”, “Sobre azul” y “Sobre negro” incluyen el fondo. Las demás tienen fondo transparente.
 
-[Descargá las 28 piezas en ZIP](descargas/cenital-marca.zip)
+El ZIP reúne los 34 archivos.
+
+[Descargá los 34 archivos en ZIP](descargas/cenital-marca.zip)
 
 ### Original
 
@@ -304,3 +306,21 @@ Los archivos de marca tienen fondo transparente, salvo la versión rojo negativo
 [Isotipo](descargas/cenital-isotipo-rojo-negativo.svg)
 
 [SVG](descargas/cenital-isotipo-rojo-negativo.svg) [PNG](descargas/cenital-isotipo-rojo-negativo.png)
+
+### Sobre azul
+
+[Logo completo](descargas/cenital-logo-sobre-azul.svg)
+
+[SVG](descargas/cenital-logo-sobre-azul.svg) [PNG](descargas/cenital-logo-sobre-azul.png)
+
+[Isotipo](descargas/cenital-isotipo-sobre-azul.svg)
+
+[SVG](descargas/cenital-isotipo-sobre-azul.svg) [PNG](descargas/cenital-isotipo-sobre-azul.png)
+
+### Sobre negro
+
+[Isotipo](descargas/cenital-isotipo-sobre-negro.svg)
+
+[SVG](descargas/cenital-isotipo-sobre-negro.svg) [PNG](descargas/cenital-isotipo-sobre-negro.png)
+
+El logo completo a dos colores no va sobre negro.

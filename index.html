@@ -112,7 +112,9 @@ tbody th{font-weight:600}
 .files>div+div img{width:auto;height:56px}
 .negative .preview span:first-child{padding:0;box-shadow:none}
 .negative .preview img{width:100%;height:136px;background:var(--fondo)}
-.negative .files>div+div img{object-fit:contain;padding-block:24.25px}
+.files.solo{grid-template-columns:1fr}
+.solo+p{font-size:16px;text-align:center}
+.negative .files>div:last-child img{object-fit:contain;padding-block:24.25px}
 .files p a{display:inline-block;padding:7px 5px;font-weight:600}
 @media(max-width:620px){
  .downloads{grid-template-columns:minmax(0,1fr)}
@@ -242,7 +244,7 @@ footer a:focus-visible{outline-color:white}
 <div><div class="twins" style="background:#001936"><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 528.03717 162.198"><use href="#ce" fill="#E3DAC9"/><use href="#letras" fill="#E3DAC9"/></svg><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 79.90419 162.125"><use href="#ce" fill="#E3DAC9"/></svg></div><h3>Hueso</h3><p>Alternativa al blanco en fondos oscuros.</p></div>
 <div><div class="twins" style="background:#FFFFFF"><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 528.03717 162.198"><use href="#ce" fill="#FE312E"/><use href="#letras" fill="#FE312E"/></svg><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 79.90419 162.125"><use href="#ce" fill="#FE312E"/></svg></div><h3>Rojo</h3><p>A una tinta sobre blanco.</p></div>
 <div><div class="twins" style="background:#FE312E"><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 528.03717 162.198"><use href="#ce" fill="#FFFFFF"/><use href="#letras" fill="#FFFFFF"/></svg><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 79.90419 162.125"><use href="#ce" fill="#FFFFFF"/></svg></div><h3>Rojo negativo</h3><p>En blanco sobre una placa roja.</p></div>
-<div><div class="twins" style="background:#061936"><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 528.03717 162.198"><use href="#ce" fill="#FE312E"/><use href="#letras" fill="#FFFFFF"/></svg><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 79.90419 162.125"><use href="#ce" fill="#FE312E"/></svg></div><h3>C roja sobre azul</h3><p>Con letras blancas sobre azul marino.</p></div>
+<div><div class="twins" style="background:#001936"><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 528.03717 162.198"><use href="#ce" fill="#FE312E"/><use href="#letras" fill="#FFFFFF"/></svg><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 79.90419 162.125"><use href="#ce" fill="#FE312E"/></svg></div><h3>C roja sobre azul</h3><p>Con letras blancas sobre azul marino. <a href="#sobre-azul">Descargá esta versión</a>.</p></div>
 </div>
 <p>Buscá un contraste de al menos 3 a 1 en cada parte de la marca. Usá la C roja solo sobre blanco (3,69 a 1) o azul marino de Cenital (4,77 a 1). También funciona en los fondos de pantalla #061936, #0E1B30 y #020913.</p>
 <div class="exception"><div><svg aria-hidden="true" class="mark " viewBox="7319.844 5560.651 79.90419 162.125"><use href="#ce" fill="#FE312E"/></svg></div><p><strong>Sobre negro, solo el isotipo puede ir en rojo.</strong> Para el logo completo elegí blanco o hueso. Nunca uses la versión de dos colores sobre negro o rojo.</p></div>
@@ -391,8 +393,9 @@ footer a:focus-visible{outline-color:white}
 <section id="descargas">
 <h2>Descargas</h2>
 <p>Elegí SVG para imprenta y diseños que necesites ampliar. Los archivos están en RGB. Acordá con la imprenta la conversión a CMYK. Usá PNG para redes y video. El logo mide 2000 px de ancho. El isotipo en PNG está listo para usar como avatar. Mide 640 px de alto y viene centrado en un cuadrado de 1000 × 1000 px.</p>
-<p>Los archivos de marca tienen fondo transparente, salvo la versión rojo negativo, que incluye la placa roja y el área de resguardo.</p>
-<p><a class="zip" href="descargas/cenital-marca.zip" download><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg> Descargá las 28 piezas en ZIP</a></p>
+<p>Las versiones “Rojo negativo”, “Sobre azul” y “Sobre negro” incluyen el fondo. Las demás tienen fondo transparente.</p>
+<p>El ZIP reúne los 34 archivos.</p>
+<p><a class="zip" href="descargas/cenital-marca.zip" download><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg> Descargá los 34 archivos en ZIP</a></p>
 <div class="downloads">
 <article style="--fondo:#FFFFFF">
 <h3>Original</h3>
@@ -484,6 +487,29 @@ footer a:focus-visible{outline-color:white}
 <p><a download href="descargas/cenital-isotipo-rojo-negativo.svg" aria-label="Descargá isotipo, versión rojo negativo, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-rojo-negativo.png" aria-label="Descargá isotipo, versión rojo negativo, en PNG">PNG</a></p>
 </div>
 </div>
+</article>
+<article id="sobre-azul" class="negative" style="--fondo:#001936">
+<h3>Sobre azul</h3>
+<div class="files">
+<div>
+<a class="preview" href="descargas/cenital-logo-sobre-azul.svg" download><span><img src="descargas/cenital-logo-sobre-azul.svg" alt="Logo completo, versión sobre azul"></span><span aria-hidden="true">Logo completo</span></a>
+<p><a download href="descargas/cenital-logo-sobre-azul.svg" aria-label="Descargá logo, versión sobre azul, en SVG">SVG</a> <a download href="descargas/cenital-logo-sobre-azul.png" aria-label="Descargá logo, versión sobre azul, en PNG">PNG</a></p>
+</div>
+<div>
+<a class="preview" href="descargas/cenital-isotipo-sobre-azul.svg" download><span><img src="descargas/cenital-isotipo-sobre-azul.svg" alt="Isotipo, versión sobre azul"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/cenital-isotipo-sobre-azul.svg" aria-label="Descargá isotipo, versión sobre azul, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-sobre-azul.png" aria-label="Descargá isotipo, versión sobre azul, en PNG">PNG</a></p>
+</div>
+</div>
+</article>
+<article id="sobre-negro" class="negative" style="--fondo:#000000">
+<h3>Sobre negro</h3>
+<div class="files solo">
+<div>
+<a class="preview" href="descargas/cenital-isotipo-sobre-negro.svg" download><span><img src="descargas/cenital-isotipo-sobre-negro.svg" alt="Isotipo, versión sobre negro"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/cenital-isotipo-sobre-negro.svg" aria-label="Descargá isotipo, versión sobre negro, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-sobre-negro.png" aria-label="Descargá isotipo, versión sobre negro, en PNG">PNG</a></p>
+</div>
+</div>
+<p>El logo completo a dos colores no va sobre negro.</p>
 </article>
 </div>
 </section>
