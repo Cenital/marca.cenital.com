@@ -54,7 +54,7 @@ section>p+p{margin-top:13px}
 h3+p{margin-top:5px}
 section>h3{margin-top:32px}
 .lead{font:400 clamp(20px,1.8vw,25px)/1.44 Lora,serif;letter-spacing:-.01em}
-.identities,.duo,.errors,.inks,.screen,.messages,.type{display:grid;gap:24px 18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.downloads,.identities,.duo,.errors,.inks,.screen,.messages,.type{display:grid;gap:24px 18px;grid-template-columns:repeat(2,minmax(0,1fr))}
 .identities{grid-template-columns:1.6fr 1fr}
 .stage,.twins,.bad,.exception>div,.margin,.joint{display:flex;align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px var(--rule)}
 .stage{height:clamp(200px,20vw,255px)}
@@ -103,8 +103,20 @@ tbody th{font-weight:600}
 .messages{background:var(--pale);padding:24px;gap:22px}
 .messages h3{font-size:17px;margin-bottom:12px}
 .messages p{font:400 18px/1.46 Lora,serif}
-.downloads a{display:inline-block;padding:8px 6px;font-weight:600}
-.downloads td{padding:2px 0}
+.downloads article{break-inside:avoid}
+.files{display:grid;grid-template-columns:minmax(0,3fr) minmax(100px,2fr);margin-top:12px;text-align:center;font-size:16px}
+.preview{display:block;text-decoration:none;font-weight:600}
+.preview:hover{text-decoration:underline}
+.preview span:first-child{display:grid;grid-template-columns:minmax(0,1fr);place-items:center;height:136px;padding:12px;background:var(--fondo);box-shadow:inset 0 0 0 1px var(--rule);margin-bottom:8px}
+.preview img{display:block;width:160px;max-width:100%;height:112px;object-fit:contain}
+.files>div+div img{width:auto;height:56px}
+.negative .preview span:first-child{padding:0;box-shadow:none}
+.negative .preview img{width:100%;height:136px;background:var(--fondo)}
+.negative .files>div+div img{object-fit:contain;padding-block:24.25px}
+.files p a{display:inline-block;padding:7px 5px;font-weight:600}
+@media(max-width:620px){
+ .downloads{grid-template-columns:minmax(0,1fr)}
+}
 footer{background:var(--ink);color:white;font-size:16px}
 footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:26px 0}
 footer a:focus-visible{outline-color:white}
@@ -144,14 +156,10 @@ footer a:focus-visible{outline-color:white}
  .screen p{display:flex;justify-content:space-between;padding:15px 18px}
  table{font-size:16px}
  td,th{padding:10px 3px}
- .downloads a{padding:10px 4px}
  .messages{padding:18px}
 }
 @media(max-width:375px){
  .twins{margin-inline:-4px}
- .downloads a{padding:10px 2px}
- .downloads th:nth-child(2){width:33%}
- .downloads thead th{line-height:1.15}
  .sizes th{max-width:110px}
  table{font-size:15px}
 }
@@ -385,15 +393,99 @@ footer a:focus-visible{outline-color:white}
 <p>Elegí SVG para imprenta y diseños que necesites ampliar. Los archivos están en RGB. Acordá con la imprenta la conversión a CMYK. Usá PNG para redes y video. El logo mide 2000 px de ancho. El isotipo en PNG está listo para usar como avatar. Mide 640 px de alto y viene centrado en un cuadrado de 1000 × 1000 px.</p>
 <p>Los archivos de marca tienen fondo transparente, salvo la versión rojo negativo, que incluye la placa roja y el área de resguardo.</p>
 <p><a class="zip" href="descargas/cenital-marca.zip" download><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg> Descargá las 28 piezas en ZIP</a></p>
-<table class="downloads"><thead><tr><th>Versión</th><th>Logo completo</th><th>Isotipo</th></tr></thead><tbody>
-<tr><th scope="row">Original</th><td><a download href="descargas/cenital-logo-original.svg" aria-label="Descargá logo, versión original, en SVG">SVG</a> <a download href="descargas/cenital-logo-original.png" aria-label="Descargá logo, versión original, en PNG">PNG</a></td><td><a download href="descargas/cenital-isotipo-original.svg" aria-label="Descargá isotipo, versión original, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-original.png" aria-label="Descargá isotipo, versión original, en PNG">PNG</a></td></tr>
-<tr><th scope="row">Azul marino</th><td><a download href="descargas/cenital-logo-azul.svg" aria-label="Descargá logo, versión azul marino, en SVG">SVG</a> <a download href="descargas/cenital-logo-azul.png" aria-label="Descargá logo, versión azul marino, en PNG">PNG</a></td><td><a download href="descargas/cenital-isotipo-azul.svg" aria-label="Descargá isotipo, versión azul marino, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-azul.png" aria-label="Descargá isotipo, versión azul marino, en PNG">PNG</a></td></tr>
-<tr><th scope="row">Negro</th><td><a download href="descargas/cenital-logo-negro.svg" aria-label="Descargá logo, versión negro, en SVG">SVG</a> <a download href="descargas/cenital-logo-negro.png" aria-label="Descargá logo, versión negro, en PNG">PNG</a></td><td><a download href="descargas/cenital-isotipo-negro.svg" aria-label="Descargá isotipo, versión negro, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-negro.png" aria-label="Descargá isotipo, versión negro, en PNG">PNG</a></td></tr>
-<tr><th scope="row">Blanco</th><td><a download href="descargas/cenital-logo-blanco.svg" aria-label="Descargá logo, versión blanco, en SVG">SVG</a> <a download href="descargas/cenital-logo-blanco.png" aria-label="Descargá logo, versión blanco, en PNG">PNG</a></td><td><a download href="descargas/cenital-isotipo-blanco.svg" aria-label="Descargá isotipo, versión blanco, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-blanco.png" aria-label="Descargá isotipo, versión blanco, en PNG">PNG</a></td></tr>
-<tr><th scope="row">Hueso</th><td><a download href="descargas/cenital-logo-hueso.svg" aria-label="Descargá logo, versión hueso, en SVG">SVG</a> <a download href="descargas/cenital-logo-hueso.png" aria-label="Descargá logo, versión hueso, en PNG">PNG</a></td><td><a download href="descargas/cenital-isotipo-hueso.svg" aria-label="Descargá isotipo, versión hueso, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-hueso.png" aria-label="Descargá isotipo, versión hueso, en PNG">PNG</a></td></tr>
-<tr><th scope="row">Rojo</th><td><a download href="descargas/cenital-logo-rojo.svg" aria-label="Descargá logo, versión rojo, en SVG">SVG</a> <a download href="descargas/cenital-logo-rojo.png" aria-label="Descargá logo, versión rojo, en PNG">PNG</a></td><td><a download href="descargas/cenital-isotipo-rojo.svg" aria-label="Descargá isotipo, versión rojo, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-rojo.png" aria-label="Descargá isotipo, versión rojo, en PNG">PNG</a></td></tr>
-<tr><th scope="row">Rojo negativo</th><td><a download href="descargas/cenital-logo-rojo-negativo.svg" aria-label="Descargá logo, versión rojo negativo, en SVG">SVG</a> <a download href="descargas/cenital-logo-rojo-negativo.png" aria-label="Descargá logo, versión rojo negativo, en PNG">PNG</a></td><td><a download href="descargas/cenital-isotipo-rojo-negativo.svg" aria-label="Descargá isotipo, versión rojo negativo, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-rojo-negativo.png" aria-label="Descargá isotipo, versión rojo negativo, en PNG">PNG</a></td></tr>
-</tbody></table>
+<div class="downloads">
+<article style="--fondo:#FFFFFF">
+<h3>Original</h3>
+<div class="files">
+<div>
+<a class="preview" href="descargas/cenital-logo-original.svg" download><span><img src="descargas/cenital-logo-original.svg" alt="Logo completo, versión original"></span><span aria-hidden="true">Logo completo</span></a>
+<p><a download href="descargas/cenital-logo-original.svg" aria-label="Descargá logo, versión original, en SVG">SVG</a> <a download href="descargas/cenital-logo-original.png" aria-label="Descargá logo, versión original, en PNG">PNG</a></p>
+</div>
+<div>
+<a class="preview" href="descargas/cenital-isotipo-original.svg" download><span><img src="descargas/cenital-isotipo-original.svg" alt="Isotipo, versión original"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/cenital-isotipo-original.svg" aria-label="Descargá isotipo, versión original, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-original.png" aria-label="Descargá isotipo, versión original, en PNG">PNG</a></p>
+</div>
+</div>
+</article>
+<article style="--fondo:#FFFFFF">
+<h3>Azul marino</h3>
+<div class="files">
+<div>
+<a class="preview" href="descargas/cenital-logo-azul.svg" download><span><img src="descargas/cenital-logo-azul.svg" alt="Logo completo, versión azul marino"></span><span aria-hidden="true">Logo completo</span></a>
+<p><a download href="descargas/cenital-logo-azul.svg" aria-label="Descargá logo, versión azul marino, en SVG">SVG</a> <a download href="descargas/cenital-logo-azul.png" aria-label="Descargá logo, versión azul marino, en PNG">PNG</a></p>
+</div>
+<div>
+<a class="preview" href="descargas/cenital-isotipo-azul.svg" download><span><img src="descargas/cenital-isotipo-azul.svg" alt="Isotipo, versión azul marino"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/cenital-isotipo-azul.svg" aria-label="Descargá isotipo, versión azul marino, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-azul.png" aria-label="Descargá isotipo, versión azul marino, en PNG">PNG</a></p>
+</div>
+</div>
+</article>
+<article style="--fondo:#FFFFFF">
+<h3>Negro</h3>
+<div class="files">
+<div>
+<a class="preview" href="descargas/cenital-logo-negro.svg" download><span><img src="descargas/cenital-logo-negro.svg" alt="Logo completo, versión negro"></span><span aria-hidden="true">Logo completo</span></a>
+<p><a download href="descargas/cenital-logo-negro.svg" aria-label="Descargá logo, versión negro, en SVG">SVG</a> <a download href="descargas/cenital-logo-negro.png" aria-label="Descargá logo, versión negro, en PNG">PNG</a></p>
+</div>
+<div>
+<a class="preview" href="descargas/cenital-isotipo-negro.svg" download><span><img src="descargas/cenital-isotipo-negro.svg" alt="Isotipo, versión negro"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/cenital-isotipo-negro.svg" aria-label="Descargá isotipo, versión negro, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-negro.png" aria-label="Descargá isotipo, versión negro, en PNG">PNG</a></p>
+</div>
+</div>
+</article>
+<article style="--fondo:#000000">
+<h3>Blanco</h3>
+<div class="files">
+<div>
+<a class="preview" href="descargas/cenital-logo-blanco.svg" download><span><img src="descargas/cenital-logo-blanco.svg" alt="Logo completo, versión blanco"></span><span aria-hidden="true">Logo completo</span></a>
+<p><a download href="descargas/cenital-logo-blanco.svg" aria-label="Descargá logo, versión blanco, en SVG">SVG</a> <a download href="descargas/cenital-logo-blanco.png" aria-label="Descargá logo, versión blanco, en PNG">PNG</a></p>
+</div>
+<div>
+<a class="preview" href="descargas/cenital-isotipo-blanco.svg" download><span><img src="descargas/cenital-isotipo-blanco.svg" alt="Isotipo, versión blanco"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/cenital-isotipo-blanco.svg" aria-label="Descargá isotipo, versión blanco, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-blanco.png" aria-label="Descargá isotipo, versión blanco, en PNG">PNG</a></p>
+</div>
+</div>
+</article>
+<article style="--fondo:#001936">
+<h3>Hueso</h3>
+<div class="files">
+<div>
+<a class="preview" href="descargas/cenital-logo-hueso.svg" download><span><img src="descargas/cenital-logo-hueso.svg" alt="Logo completo, versión hueso"></span><span aria-hidden="true">Logo completo</span></a>
+<p><a download href="descargas/cenital-logo-hueso.svg" aria-label="Descargá logo, versión hueso, en SVG">SVG</a> <a download href="descargas/cenital-logo-hueso.png" aria-label="Descargá logo, versión hueso, en PNG">PNG</a></p>
+</div>
+<div>
+<a class="preview" href="descargas/cenital-isotipo-hueso.svg" download><span><img src="descargas/cenital-isotipo-hueso.svg" alt="Isotipo, versión hueso"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/cenital-isotipo-hueso.svg" aria-label="Descargá isotipo, versión hueso, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-hueso.png" aria-label="Descargá isotipo, versión hueso, en PNG">PNG</a></p>
+</div>
+</div>
+</article>
+<article style="--fondo:#FFFFFF">
+<h3>Rojo</h3>
+<div class="files">
+<div>
+<a class="preview" href="descargas/cenital-logo-rojo.svg" download><span><img src="descargas/cenital-logo-rojo.svg" alt="Logo completo, versión rojo"></span><span aria-hidden="true">Logo completo</span></a>
+<p><a download href="descargas/cenital-logo-rojo.svg" aria-label="Descargá logo, versión rojo, en SVG">SVG</a> <a download href="descargas/cenital-logo-rojo.png" aria-label="Descargá logo, versión rojo, en PNG">PNG</a></p>
+</div>
+<div>
+<a class="preview" href="descargas/cenital-isotipo-rojo.svg" download><span><img src="descargas/cenital-isotipo-rojo.svg" alt="Isotipo, versión rojo"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/cenital-isotipo-rojo.svg" aria-label="Descargá isotipo, versión rojo, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-rojo.png" aria-label="Descargá isotipo, versión rojo, en PNG">PNG</a></p>
+</div>
+</div>
+</article>
+<article class="negative" style="--fondo:#FE312E">
+<h3>Rojo negativo</h3>
+<div class="files">
+<div>
+<a class="preview" href="descargas/cenital-logo-rojo-negativo.svg" download><span><img src="descargas/cenital-logo-rojo-negativo.svg" alt="Logo completo, versión rojo negativo"></span><span aria-hidden="true">Logo completo</span></a>
+<p><a download href="descargas/cenital-logo-rojo-negativo.svg" aria-label="Descargá logo, versión rojo negativo, en SVG">SVG</a> <a download href="descargas/cenital-logo-rojo-negativo.png" aria-label="Descargá logo, versión rojo negativo, en PNG">PNG</a></p>
+</div>
+<div>
+<a class="preview" href="descargas/cenital-isotipo-rojo-negativo.svg" download><span><img src="descargas/cenital-isotipo-rojo-negativo.svg" alt="Isotipo, versión rojo negativo"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/cenital-isotipo-rojo-negativo.svg" aria-label="Descargá isotipo, versión rojo negativo, en SVG">SVG</a> <a download href="descargas/cenital-isotipo-rojo-negativo.png" aria-label="Descargá isotipo, versión rojo negativo, en PNG">PNG</a></p>
+</div>
+</div>
+</article>
+</div>
 </section>
 </main>
 </div>

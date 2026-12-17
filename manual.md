@@ -235,12 +235,72 @@ Los archivos de marca tienen fondo transparente, salvo la versión rojo negativo
 
 [Descargá las 28 piezas en ZIP](descargas/cenital-marca.zip)
 
-| Versión | Logo completo | Isotipo |
-| --- | --- | --- |
-| Original | [SVG](descargas/cenital-logo-original.svg) [PNG](descargas/cenital-logo-original.png) | [SVG](descargas/cenital-isotipo-original.svg) [PNG](descargas/cenital-isotipo-original.png) |
-| Azul marino | [SVG](descargas/cenital-logo-azul.svg) [PNG](descargas/cenital-logo-azul.png) | [SVG](descargas/cenital-isotipo-azul.svg) [PNG](descargas/cenital-isotipo-azul.png) |
-| Negro | [SVG](descargas/cenital-logo-negro.svg) [PNG](descargas/cenital-logo-negro.png) | [SVG](descargas/cenital-isotipo-negro.svg) [PNG](descargas/cenital-isotipo-negro.png) |
-| Blanco | [SVG](descargas/cenital-logo-blanco.svg) [PNG](descargas/cenital-logo-blanco.png) | [SVG](descargas/cenital-isotipo-blanco.svg) [PNG](descargas/cenital-isotipo-blanco.png) |
-| Hueso | [SVG](descargas/cenital-logo-hueso.svg) [PNG](descargas/cenital-logo-hueso.png) | [SVG](descargas/cenital-isotipo-hueso.svg) [PNG](descargas/cenital-isotipo-hueso.png) |
-| Rojo | [SVG](descargas/cenital-logo-rojo.svg) [PNG](descargas/cenital-logo-rojo.png) | [SVG](descargas/cenital-isotipo-rojo.svg) [PNG](descargas/cenital-isotipo-rojo.png) |
-| Rojo negativo | [SVG](descargas/cenital-logo-rojo-negativo.svg) [PNG](descargas/cenital-logo-rojo-negativo.png) | [SVG](descargas/cenital-isotipo-rojo-negativo.svg) [PNG](descargas/cenital-isotipo-rojo-negativo.png) |
+### Original
+
+[Logo completo](descargas/cenital-logo-original.svg)
+
+[SVG](descargas/cenital-logo-original.svg) [PNG](descargas/cenital-logo-original.png)
+
+[Isotipo](descargas/cenital-isotipo-original.svg)
+
+[SVG](descargas/cenital-isotipo-original.svg) [PNG](descargas/cenital-isotipo-original.png)
+
+### Azul marino
+
+[Logo completo](descargas/cenital-logo-azul.svg)
+
+[SVG](descargas/cenital-logo-azul.svg) [PNG](descargas/cenital-logo-azul.png)
+
+[Isotipo](descargas/cenital-isotipo-azul.svg)
+
+[SVG](descargas/cenital-isotipo-azul.svg) [PNG](descargas/cenital-isotipo-azul.png)
+
+### Negro
+
+[Logo completo](descargas/cenital-logo-negro.svg)
+
+[SVG](descargas/cenital-logo-negro.svg) [PNG](descargas/cenital-logo-negro.png)
+
+[Isotipo](descargas/cenital-isotipo-negro.svg)
+
+[SVG](descargas/cenital-isotipo-negro.svg) [PNG](descargas/cenital-isotipo-negro.png)
+
+### Blanco
+
+[Logo completo](descargas/cenital-logo-blanco.svg)
+
+[SVG](descargas/cenital-logo-blanco.svg) [PNG](descargas/cenital-logo-blanco.png)
+
+[Isotipo](descargas/cenital-isotipo-blanco.svg)
+
+[SVG](descargas/cenital-isotipo-blanco.svg) [PNG](descargas/cenital-isotipo-blanco.png)
+
+### Hueso
+
+[Logo completo](descargas/cenital-logo-hueso.svg)
+
+[SVG](descargas/cenital-logo-hueso.svg) [PNG](descargas/cenital-logo-hueso.png)
+
+[Isotipo](descargas/cenital-isotipo-hueso.svg)
+
+[SVG](descargas/cenital-isotipo-hueso.svg) [PNG](descargas/cenital-isotipo-hueso.png)
+
+### Rojo
+
+[Logo completo](descargas/cenital-logo-rojo.svg)
+
+[SVG](descargas/cenital-logo-rojo.svg) [PNG](descargas/cenital-logo-rojo.png)
+
+[Isotipo](descargas/cenital-isotipo-rojo.svg)
+
+[SVG](descargas/cenital-isotipo-rojo.svg) [PNG](descargas/cenital-isotipo-rojo.png)
+
+### Rojo negativo
+
+[Logo completo](descargas/cenital-logo-rojo-negativo.svg)
+
+[SVG](descargas/cenital-logo-rojo-negativo.svg) [PNG](descargas/cenital-logo-rojo-negativo.png)
+
+[Isotipo](descargas/cenital-isotipo-rojo-negativo.svg)
+
+[SVG](descargas/cenital-isotipo-rojo-negativo.svg) [PNG](descargas/cenital-isotipo-rojo-negativo.png)
