@@ -219,13 +219,26 @@ Si un pago falla, evitá “deuda”, “mora” y “regularizá”.
 
 Preguntá “¿Cómo querés pagar?” y ofrecé “Tarjeta” o “Cuenta bancaria”. Si hace falta anticipar una redirección, nombrá al procesador en la explicación.
 
+## Cuentas oficiales
+
+| Red | Cuenta |
+| --- | --- |
+| X | [@cenitalcom](https://x.com/cenitalcom) |
+| Instagram | [@cenitalcom](https://www.instagram.com/cenitalcom/) |
+| Facebook | [/cenitalcom](https://www.facebook.com/cenitalcom) |
+| LinkedIn | [/cenitalcom](https://www.linkedin.com/company/cenitalcom) |
+| YouTube | [@cenitalcom](https://www.youtube.com/cenitalcom) |
+| Telegram (canal) | [t.me/cenitalcom](https://t.me/cenitalcom) |
+
+Al abrir una cuenta en otra red, priorizá el usuario “cenitalcom”.
+
 ## Producto digital
 
 Usá el azul marino para la lectura, el rojo para destacar información y el amarillo con texto azul para invitar a sumarse. Combiná Lora en las notas, Noto Sans en los titulares y Source Sans 3 en la interfaz.
 
 Verificá un contraste mínimo de 4,5 a 1 en texto común y de 3 a 1 en texto grande, contornos necesarios y foco. Probá la navegación con teclado y el zoom al 200 %. Dejá el foco visible y dales un nombre accesible a los controles.
 
-Hablá de vos y explicá cómo resolver cada error. Al abrir una cuenta en otra red, priorizá el usuario “cenitalcom”.
+Hablá de vos y explicá cómo resolver cada error.
 
 ## Descargas
 
