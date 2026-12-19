@@ -2,7 +2,7 @@
 
 # Manual de marca
 
-Versión 2.0 · 17 de diciembre de 2026
+Versión 2.1 · 19 de diciembre de 2026
 
 ## Introducción
 

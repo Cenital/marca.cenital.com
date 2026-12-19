@@ -2,7 +2,7 @@
 
 Guía de uso de la marca de Cenital para imprentas, otros medios, organizaciones aliadas y equipos propios: logo e isotipo, versiones de color, resguardo, tamaño mínimo, usos no permitidos, color, tipografía, voz y descargas.
 
-Versión 2.0 · 17 de diciembre de 2026.
+La versión y la fecha vigentes figuran en `index.html`. Consultá el [historial de cambios](CHANGELOG.md).
 
 Se publica en https://marca.cenital.com.
 
