@@ -109,13 +109,31 @@ Igualá las alturas siempre que puedas y respetá el área de resguardo de cada 
 
 En este ejemplo, Cenital y la marca ficticia Aliada comparten altura y fondo blanco. Pedí a la otra organización la versión oficial para el fondo elegido y usala sin cambios.
 
-### Correos de Mejores amigos
+## Mejores amigos
+
+Usá el logo completo para identificar a Mejores amigos. Si el nombre ya aparece en la pieza, podés usar el sello solo.
+
+### Logo completo
+
+PNG de 5267 × 2210 px
+
+[SVG](descargas/mejores-amigos-logo.svg) [PNG](descargas/mejores-amigos-logo.png)
+
+### Isotipo
+
+PNG de 2000 × 2000 px
+
+[SVG](descargas/mejores-amigos-isotipo.svg) [PNG](descargas/mejores-amigos-isotipo.png)
+
+### Encabezado de correos
+
+Los correos usan una versión de trazo más fino. El ejemplo muestra su tamaño de uso.
 
 En el encabezado sobre fondo blanco, ubicá Mejores amigos a la izquierda y Cenital a la derecha. Alineá la base de las letras de “Amigos” con la de “Cenital”. La cola de la g queda por debajo de esa línea.
 
 En este encabezado, las dos marcas funcionan como una unidad. Usá el logo de Mejores amigos a 109 px de ancho y el de Cenital a 98 px, con 35 px entre ambos.
 
-Ir a la descarga del logo de Mejores amigos
+Ir a las descargas de Mejores amigos
 
 ## Color
 
@@ -254,9 +272,9 @@ Elegí SVG para imprenta y diseños que necesites ampliar. Los archivos están e
 
 Las versiones “Rojo negativo”, “Sobre azul” y “Sobre negro” incluyen el fondo. Las demás tienen fondo transparente.
 
-El ZIP reúne los 35 archivos.
+El ZIP reúne los 39 archivos.
 
-[Descargá los 35 archivos en ZIP](descargas/cenital-marca.zip)
+[Descargá los 39 archivos en ZIP](descargas/cenital-marca.zip)
 
 ### Original
 
@@ -348,8 +366,12 @@ El logo completo a dos colores no va sobre negro.
 
 ### Mejores amigos
 
-[Logo para correos](descargas/mejores-amigos.png)
+[Logo completo](descargas/mejores-amigos-logo.svg)
 
-[PNG · 218 × 82 px](descargas/mejores-amigos.png)
+[SVG](descargas/mejores-amigos-logo.svg) [PNG](descargas/mejores-amigos-logo.png)
 
-Fondo transparente. Usalo sobre blanco.
+[Isotipo](descargas/mejores-amigos-isotipo.svg)
+
+[SVG](descargas/mejores-amigos-isotipo.svg) [PNG](descargas/mejores-amigos-isotipo.png)
+
+[Versión para correos · PNG de 218 × 82 px](descargas/mejores-amigos.png)

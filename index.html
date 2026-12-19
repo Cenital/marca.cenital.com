@@ -90,7 +90,14 @@ tbody th{font-weight:600}
 .mail-logos>div{display:flex;align-items:flex-start;gap:35px;max-width:563px;width:100%;padding-bottom:14px;border-bottom:2px dotted #e6e6e6}
 .mail-logos img{display:block;width:109px;height:auto}
 .mail-logos img+img{width:98px;margin-top:6px}
-#descarga-mejores-amigos .preview img{width:109px;height:41px}
+.ma-pair{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.ma-pair .stage{height:clamp(196px,20vw,270px);padding:24px}
+.ma-pair img{display:block;width:100%;max-width:440px}
+.ma-pair .seal{max-width:136px}
+.ma-pair h3{margin:12px 0 4px}
+.ma-pair p{font-size:16px}
+.ma-pair a{display:inline-block;padding:8px 0;margin-right:14px;font-weight:600}
+@media(max-width:680px){.ma-pair{grid-template-columns:1fr}.ma-pair .stage{padding:18px}.ma-pair .seal{width:110px}}
 .inks{font-size:16px;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr));font-variant-numeric:tabular-nums;margin-top:14px}
 .inks>div:only-child,.inks>div:first-child:nth-last-child(2),.inks>div:first-child:nth-last-child(2)+div{grid-column:span 2}
 .ink{height:85px;margin-bottom:10px}
@@ -214,6 +221,7 @@ footer a:focus-visible{outline-color:white}
 <a href="#fondos">Usos sobre fondos e imágenes</a>
 <a href="#usos">Usos no permitidos</a>
 <a href="#convivencia">Convivencia con otras marcas</a>
+<a href="#mejores-amigos">Mejores amigos</a>
 <a href="#color">Color</a>
 <a href="#tipografia">Tipografía</a>
 <a href="#voz">Voz</a>
@@ -342,11 +350,31 @@ footer a:focus-visible{outline-color:white}
 <path d="M55 90H505M55 130H505" stroke="#8892A2" stroke-dasharray="4 5"/>
 <g fill="#58595E"><path d="M311 110l20-20 20 20-20 20zM330 110l20-20 20 20-20 20Z" fill-rule="evenodd"/><text x="379" y="122" font-size="38" font-weight="700">Aliada</text></g>
 </svg></div><p>En este ejemplo, Cenital y la marca ficticia Aliada comparten altura y fondo blanco. Pedí a la otra organización la versión oficial para el fondo elegido y usala sin cambios.</p>
-<h3 id="mejores-amigos">Correos de Mejores amigos</h3>
+</section>
+
+<section id="mejores-amigos">
+<h2>Mejores amigos</h2>
+<p>Usá el logo completo para identificar a Mejores amigos. Si el nombre ya aparece en la pieza, podés usar el sello solo.</p>
+<div class="ma-pair">
+<article>
+<div class="stage"><img src="descargas/mejores-amigos-logo.svg" alt="Mejores amigos en dos líneas con el sello junto a la primera"></div>
+<h3>Logo completo</h3>
+<p>PNG de 5267 × 2210 px</p>
+<p><a download href="descargas/mejores-amigos-logo.svg" aria-label="Descargá el logo de Mejores amigos en SVG">SVG</a> <a download href="descargas/mejores-amigos-logo.png" aria-label="Descargá el logo de Mejores amigos en PNG">PNG</a></p>
+</article>
+<article>
+<div class="stage"><img class="seal" src="descargas/mejores-amigos-isotipo.svg" alt="Sello de Mejores amigos con una tilde en el centro"></div>
+<h3>Isotipo</h3>
+<p>PNG de 2000 × 2000 px</p>
+<p><a download href="descargas/mejores-amigos-isotipo.svg" aria-label="Descargá el isotipo de Mejores amigos en SVG">SVG</a> <a download href="descargas/mejores-amigos-isotipo.png" aria-label="Descargá el isotipo de Mejores amigos en PNG">PNG</a></p>
+</article>
+</div>
+<h3>Encabezado de correos</h3>
+<p>Los correos usan una versión de trazo más fino. El ejemplo muestra su tamaño de uso.</p>
 <p>En el encabezado sobre fondo blanco, ubicá Mejores amigos a la izquierda y Cenital a la derecha. Alineá la base de las letras de “Amigos” con la de “Cenital”. La cola de la g queda por debajo de esa línea.</p>
 <div class="joint mail-logos"><div><img src="descargas/mejores-amigos.png" alt="Mejores amigos"><img src="descargas/cenital-logo-original.svg" alt="Cenital"></div></div>
 <p>En este encabezado, las dos marcas funcionan como una unidad. Usá el logo de Mejores amigos a 109 px de ancho y el de Cenital a 98 px, con 35 px entre ambos.</p>
-<p><a href="#descarga-mejores-amigos">Ir a la descarga del logo de Mejores amigos</a></p>
+<p><a href="#descarga-mejores-amigos">Ir a las descargas de Mejores amigos</a></p>
 </section>
 
 <section id="color">
@@ -418,8 +446,8 @@ footer a:focus-visible{outline-color:white}
 <h2>Descargas</h2>
 <p>Elegí SVG para imprenta y diseños que necesites ampliar. Los archivos están en RGB. Acordá con la imprenta la conversión a CMYK. Usá PNG para redes y video. El logo de Cenital en PNG mide 2000 px de ancho. El isotipo en PNG está listo para usar como avatar. Mide 640 px de alto y viene centrado en un cuadrado de 1000 × 1000 px.</p>
 <p>Las versiones “Rojo negativo”, “Sobre azul” y “Sobre negro” incluyen el fondo. Las demás tienen fondo transparente.</p>
-<p>El ZIP reúne los 35 archivos.</p>
-<p><a class="zip" href="descargas/cenital-marca.zip" download><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg> Descargá los 35 archivos en ZIP</a></p>
+<p>El ZIP reúne los 39 archivos.</p>
+<p><a class="zip" href="descargas/cenital-marca.zip" download><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg> Descargá los 39 archivos en ZIP</a></p>
 <div class="downloads">
 <article style="--fondo:#FFFFFF">
 <h3>Original</h3>
@@ -537,13 +565,17 @@ footer a:focus-visible{outline-color:white}
 </article>
 <article id="descarga-mejores-amigos" style="--fondo:#FFFFFF">
 <h3>Mejores amigos</h3>
-<div class="files solo">
+<div class="files">
 <div>
-<a class="preview" href="descargas/mejores-amigos.png" download><span><img src="descargas/mejores-amigos.png" alt="Logo de Mejores amigos"></span><span aria-hidden="true">Logo para correos</span></a>
-<p><a download href="descargas/mejores-amigos.png" aria-label="Descargá el logo de Mejores amigos en PNG">PNG · 218 × 82 px</a></p>
+<a class="preview" href="descargas/mejores-amigos-logo.svg" download><span><img src="descargas/mejores-amigos-logo.svg" alt="Logo de Mejores amigos"></span><span aria-hidden="true">Logo completo</span></a>
+<p><a download href="descargas/mejores-amigos-logo.svg" aria-label="Logo de Mejores amigos en SVG">SVG</a> <a download href="descargas/mejores-amigos-logo.png" aria-label="Logo de Mejores amigos en PNG">PNG</a></p>
+</div>
+<div>
+<a class="preview" href="descargas/mejores-amigos-isotipo.svg" download><span><img src="descargas/mejores-amigos-isotipo.svg" alt="Isotipo de Mejores amigos"></span><span aria-hidden="true">Isotipo</span></a>
+<p><a download href="descargas/mejores-amigos-isotipo.svg" aria-label="Isotipo de Mejores amigos en SVG">SVG</a> <a download href="descargas/mejores-amigos-isotipo.png" aria-label="Isotipo de Mejores amigos en PNG">PNG</a></p>
 </div>
 </div>
-<p>Fondo transparente. Usalo sobre blanco.</p>
+<p><a download href="descargas/mejores-amigos.png">Versión para correos · PNG de 218 × 82 px</a></p>
 </article>
 </div>
 </section>
